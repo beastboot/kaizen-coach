@@ -4,7 +4,7 @@
 <style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}</style>
 </head><body>
 <h1>Kaizen privacy policy</h1>
-<p><em>Last updated: 5 December 2026</em></p>
+<p><em>Last updated: 5 December 2026 (storage moved to Google Drive, 90-day retention)</em></p>
 <p>Kaizen is a personal AI fitness coach used by a single person (its owner) for their own health tracking.</p>
 <h2>What data Kaizen accesses</h2>
 <p>With the owner's explicit consent through Google sign-in, Kaizen reads (read-only) the owner's own data from the
@@ -13,8 +13,11 @@ It also stores what the owner sends it in Telegram: meals, water, weight, measur
 <h2>How the data is used</h2>
 <p>Only to coach the owner: to show progress, adjust calorie targets, and time reminders (for example, starting the
 day's schedule when the owner wakes up). Kaizen never writes to the owner's Google or Fitbit account.</p>
-<h2>Where the data is stored</h2>
-<p>In a local database on the owner's own computer. Kaizen has no server, no other users, and no analytics.</p>
+<h2>Where the data is stored and for how long</h2>
+<p>In a Google Sheet in the owner's own Google Drive, processed by a Google Apps Script project in the owner's own
+Google account. Kaizen has no other server, no other users and no analytics.
+All logged data (meals, water, weight, workouts, check-ins, measurements and Fitbit data) is automatically deleted
+after <strong>90 days</strong>. Only the owner's profile and settings are kept longer.</p>
 <h2>Sharing</h2>
 <p>Data is never sold or shared with third parties and is not used for advertising. To generate coaching messages,
 short summaries of the owner's data are sent to an AI model provider (Google Gemini or Anthropic Claude) at the time of
@@ -24,7 +27,7 @@ including the Limited Use requirements.</p>
 <h2>Deleting data and revoking access</h2>
 <p>The owner can revoke Kaizen's access at any time at
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and delete all stored data
-by deleting Kaizen's local database.</p>
+by deleting the Kaizen Google Sheet and its script.</p>
 <h2>Contact</h2>
 <p>Kaizen is a private project and is not offered to anyone other than its owner. Questions can be raised through the
 issues page of the repository that hosts this site.</p>
