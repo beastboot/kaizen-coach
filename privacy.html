@@ -19,11 +19,17 @@ Google account. Kaizen has no other server, no other users and no analytics.
 All logged data (meals, water, weight, workouts, check-ins, measurements and Fitbit data) is automatically deleted
 after <strong>90 days</strong>. Only the owner's profile and settings are kept longer.</p>
 <h2>Sharing</h2>
-<p>Data is never sold or shared with third parties and is not used for advertising. To generate coaching messages,
-short summaries of the owner's data are sent to an AI model provider (Google Gemini or Anthropic Claude) at the time of
-the request. The use of information received from Google APIs adheres to the
-<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-including the Limited Use requirements.</p>
+<p>Data is not sold or shared, with two exceptions the owner controls:</p>
+<ul>
+<li>Meal photos and messages are sent to Google Gemini (or Anthropic Claude as a fallback) to estimate nutrition and write replies.</li>
+<li><strong>Accountability partner (optional):</strong> if the owner invites a friend, that friend receives a weekly summary on Telegram:
+consistency score, weight change, number of gym days and number of days food was logged. Never meals, messages or photos.
+The friend's Telegram chat ID and first name are stored until the owner or the friend stops it.</li>
+</ul>
+<p><strong>Progress photos:</strong> Kaizen stores only a Telegram file reference (not the image) for 90 days, to show a before/after.
+The photo itself stays in the owner's Telegram chat until they delete it. Photos sent after a progress-photo reminder,
+or with a caption like "progress", are not sent to any AI service.</p>
+
 <h2>Deleting data and revoking access</h2>
 <p>The owner can revoke Kaizen's access at any time at
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and delete all stored data
